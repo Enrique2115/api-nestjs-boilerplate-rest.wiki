@@ -1,6 +1,8 @@
-# Docker Image Size: template (v2025.06.02)
-## 🐳 Image Metrics
+## Version: v2025.06.02
 **Branch**: template/media
-**Commit**: [2dbb630](https://github.com/Enrique2115/api-nestjs-boilerplate-rest/commit/2dbb63075fbbd9139ea6e9edfc4d473eb94cad6c)
+**Commit**: [258a5ef](https://github.com/Enrique2115/api-nestjs-boilerplate-rest/commit/258a5ef1ca8a1ad9d98f472bbdf289b65ac3cfc1)
 **Size**: 377MB
-**Last updated**: Mon Jun  2 18:57:19 UTC 2025
+**Updated**: 2025-06-02 19:20:59 UTC
+
+---
+

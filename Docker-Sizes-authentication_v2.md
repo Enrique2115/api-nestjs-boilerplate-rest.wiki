@@ -1,0 +1,13 @@
+# Docker Image Size History: authentication_v2
+
+## Version: v2025.06.08
+**Branch**: template/authentication_v2
+
+**Commit**: [fcfd4a8](https://github.com/Enrique2115/api-nestjs-boilerplate-rest/commit/fcfd4a8379bad3857662a9024c37eb4b6e2d8aae)
+
+**Size**: 371MB
+
+**Updated**: 2025-06-08 09:28:00 UTC
+
+---
+

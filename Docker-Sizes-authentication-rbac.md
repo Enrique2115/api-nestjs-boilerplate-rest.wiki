@@ -1,5 +1,16 @@
 # Docker Image Size History: authentication-rbac
 
+## Version: v2025.10.06
+**Branch**: template/authentication-rbac
+
+**Commit**: [a67dfe0](https://github.com/Enrique2115/api-nestjs-boilerplate-rest/commit/a67dfe0b22f9ab37159ebe86fb70b2af49c61945)
+
+**Size**: 366MB
+
+**Updated**: 2025-10-06 19:18:44 UTC
+
+---
+
 ## Version: v2025.06.09
 **Branch**: template/authentication-rbac
 
